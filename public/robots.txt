@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /bookings
+Disallow: /profile
+Disallow: /messages
+Disallow: /notifications
+Disallow: /auth/verify
+Disallow: /pro
+Disallow: /pro/
+
+Sitemap: https://batsiro.astraminds.co.zw/sitemap.xml
